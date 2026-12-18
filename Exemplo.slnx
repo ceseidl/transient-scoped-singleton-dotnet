@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/LifetimesApi/LifetimesApi.csproj" />
+  <Project Path="src/LifetimesDemo/LifetimesDemo.csproj" />
+  <Project Path="tests/LifetimesDemo.Tests/LifetimesDemo.Tests.csproj" />
+</Solution>
